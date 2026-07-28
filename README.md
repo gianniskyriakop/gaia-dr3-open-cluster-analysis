@@ -116,6 +116,15 @@ gaiadr3_cluster_stars.fits
 
 This file contains Gaia DR3 measurements for stars associated with a collection of stellar clusters.
 
+The dataset is not included in this repository. To run the notebooks, place the FITS file in the same directory as the notebooks:
+
+gaia-dr3-open-cluster-analysis/
+├── 01_exploratory_cluster_analysis.ipynb
+├── 02_king_profile_fitting.ipynb
+├── 03_bayesian_distance_and_mass_inference.ipynb
+├── gaiadr3_cluster_stars.fits
+└── README.md
+
 ## Technologies and Libraries
 
 The analysis was completed in Python using:
